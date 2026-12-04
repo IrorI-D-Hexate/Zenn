@@ -12,7 +12,7 @@ published: false
 
 https://x.com/supermomonga/status/2069310134543962144?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E2069310134543962144%7Ctwgr%5Eca06fd691d6a87e5d82ef0664b5ade574ff00c60%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Fembed.zenn.studio%2Ftweetzenn-embedded__74851a1dd6e93
 
-![](images/howto_connect_paseowithnetbird/paseo_app.png)
+![](/images/howto_connect_paseowithnetbird/paseo_app.png)
 
 そのため、これを外出先でも使えるようにしようと思い、既存のNetbird VPNを利用して自宅PCのPaseoにAndroidのPaseoからアクセスするためにセットアップした手順を備忘録的に書きます。
 
@@ -43,7 +43,7 @@ https://x.com/supermomonga/status/2069310134543962144?ref_src=twsrc%5Etfw%7Ctwca
 }
 ```
 このうち `daemon.listen` の項目について、Netbirdで自宅PCに割り当てられているプライベートIPアドレスを追記してください。(見づらいですが画像中赤下線のアドレスを用いてください)
-![](images/howto_connect_paseowithnetbird/netbird_show_ip.png)
+![](/images/howto_connect_paseowithnetbird/netbird_show_ip.png)
 
 ```json
 {
@@ -69,8 +69,8 @@ https://x.com/supermomonga/status/2069310134543962144?ref_src=twsrc%5Etfw%7Ctwca
 ```
 
 あとは、AndroidにインストールしたPaseoからホストを追加を選び、追加したIPアドレスとポートを入力、任意のパスワードを設定して「接続」ボタンを押すことで、AndroidクライアントからPCクライアントへのアクセスが通ります。
-![](images/howto_connect_paseowithnetbird/paseo_add_host.jpg)
-![](images/howto_connect_paseowithnetbird/paseo_input_host.jpg)
+![](/images/howto_connect_paseowithnetbird/paseo_add_host.jpg)
+![](/images/howto_connect_paseowithnetbird/paseo_input_host.jpg)
 
 # トラブルシューティング
 
