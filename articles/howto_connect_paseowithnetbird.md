@@ -3,7 +3,7 @@ title: "Netbirdを使って外出先Androidを自宅PC上のPaseoに繋げる話
 emoji: "🐦‍⬛"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["Netbird", "claudecode", "paseo", "リモート開発", "AI Agent"]
-published: false
+published: true
 ---
 # はじめに
 皆さんはもうAI Agentを使ってバリバリ開発していることだと思います。
