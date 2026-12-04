@@ -42,7 +42,7 @@ https://x.com/supermomonga/status/2069310134543962144?ref_src=twsrc%5Etfw%7Ctwca
   }
 }
 ```
-このうち `daemon.listen` の項目について、Netbirdで自宅PCに割り当てられているプライベートIPアドレスを追記してください。(見づらいですが画像中赤下線のアドレスを用いてください)
+このうち `daemon.listen` の項目について、Netbirdで自宅PCに割り当てられているプライベートIPアドレスを追記してください。(見づらいですが、ホストにしたいピアの画像中赤下線にあるアドレスを用いてください)
 ![](/images/howto_connect_paseowithnetbird/netbird_show_ip.png)
 
 ```json
